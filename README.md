@@ -7,7 +7,7 @@ This repository contains the cleaned dataset, reproducible Python cleaning noteb
 ## Files
 - `zephyrlink_customers_clean.csv` — Cleaned dataset (4,000 rows, 21 columns)
 - `zephyrlink_cleaning.ipynb` — Google Colab / Jupyter notebook with full cleaning & validation code
-- `3-cleaning-log.pdf` — Cleaning log documenting all issues, missing values, standardisation, and checks
+- `Grace Cynthia_Workora Data Analytics Task 1.pdf` — Cleaning log documenting all issues, missing values, standardisation, and checks
 
 ## Row Count Summary
 - Raw file: **4,038** rows (18 columns)
